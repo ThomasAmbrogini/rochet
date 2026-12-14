@@ -5,10 +5,10 @@ plugins {
 }
 
 android {
-  namespace = "com.example.rochet"
+  namespace = "io.github.thomasambrogini.rochet"
   compileSdk = 37
   defaultConfig {
-    applicationId = "com.example.rochet"
+    applicationId = "io.github.thomasambrogini.rochet"
     minSdk = 24
     targetSdk = 37
     versionCode = 1
@@ -76,6 +76,9 @@ dependencies {
   androidTestImplementation(libs.androidx.test.ext.junit)
   androidTestImplementation(libs.androidx.test.runner)
   androidTestImplementation(libs.androidx.test.espresso.core)
+
+  // Storage
+  implementation(libs.androidx.datastore.preferences)
 
   // Navigation
   implementation(libs.androidx.navigation3.ui)
